@@ -1,4 +1,5 @@
 # Hello everyone this is a write-up for Corridor room in try hack me.
+https://tryhackme.com/room/corridor
 ### First thing to do is running nmap for port scanning, nothing is found but port 80[HTTP].
 
 ![nmap_sacn](https://user-images.githubusercontent.com/91025219/195116014-fe7b3bf1-f1e5-41cf-b736-9556aaf3c38f.jpg)
@@ -14,16 +15,18 @@
 
 ### Going to any online hash analyzer and identifying it.
 
-![hash_idenefy](https://user-images.githubusercontent.com/91025219/195122169-6e90ba68-54a9-41f0-bef2-207864d03266.jpg)
+![hashedit1](https://user-images.githubusercontent.com/91025219/195127249-eefcb83a-1a0e-4b3b-ba0f-24986b8d918b.jpg)
+
 
 ### Cracking the hash with john the ripper(the website in the picture above also cracks MD5 hashes).
 
-![1](https://user-images.githubusercontent.com/91025219/195121029-3167484c-0038-406e-8876-9ee2bcd025f4.jpg)
+![john_edited](https://user-images.githubusercontent.com/91025219/195127336-24568716-8666-4952-b659-13a5ef9e8b46.jpg)
+
 
 ### if you continue cracking you will find that these hashed are sequences from 1 to 13.
 
 ### Since IDOR is mentioned in the room description numbers like -1, 0, and 1 are relatable, so I generated an MD5 hash for 0 and pasted it into the URL.
 
-![zero_hash](https://user-images.githubusercontent.com/91025219/195121476-64bc8603-e55c-48e7-ba69-54bb40eab603.jpg)
+![zedit](https://user-images.githubusercontent.com/91025219/195127629-b58a4766-be1a-4b83-bf99-452fe4747824.jpg)
+![edit_flag](https://user-images.githubusercontent.com/91025219/195127826-7d635610-8495-46e3-b022-5aa66c8241bd.jpg)
 
-![flag](https://user-images.githubusercontent.com/91025219/195121579-24c189db-7c5f-4f89-8419-2df3d5a09cd0.jpg)
